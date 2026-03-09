@@ -1,0 +1,12 @@
+@media(max-width:768px){
+
+.forecast-container{
+flex-direction:column;
+}
+
+.forecast-day{
+width:100%;
+margin-bottom:10px;
+}
+
+}
